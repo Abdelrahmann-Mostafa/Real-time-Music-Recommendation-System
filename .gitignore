@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (Very large, do not push to GitHub)
+data/raw/
+data/processed/
+*.csv
+*.tsv
+*.zip
+*.tar.gz
+*.parquet
+
+# Models (Large binary files)
+models/
+saved_model/
+
+# Spark / Kafka Checkpoints & Temp
+/tmp/
+checkpoints/
+metastore_db/
+derby.log
+spark-warehouse/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
